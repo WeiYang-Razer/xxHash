@@ -1,0 +1,35 @@
+{
+  "name": "xxhash",
+  "version": "0.8.3.0",
+  "schemaVersion": 2,
+  "description": "Extremely fast non-cryptographic hash algorithm (xxHash)",
+  "kind": "StaticLib",
+
+  "options": {
+    "shared": { "default": false, "allowed": [true, false] }
+  },
+
+  "compatibility": {
+    "compiler.cppstd": "lte",
+    "compiler.runtime": "exact",
+    "options.shared": "exact"
+  },
+
+  "build": {
+    "system":    "cmake",
+    "generator": ["Ninja Multi-Config", "Visual Studio 17 2022"],
+    "configs":   ["Debug", "Release", "RelWithDebInfo", "MinSizeRel"],
+    "configure": [
+      "-DBUILD_SHARED_LIBS=${options.shared}",
+      "-DXXHASH_BUILD_XXHSUM=OFF",
+      "-DXXHASH_BUNDLED_MODE=OFF",
+      "-DCMAKE_DEBUG_POSTFIX=d",
+      "-DCMAKE_RELWITHDEBINFO_POSTFIX=rd",
+      "-DCMAKE_MINSIZEREL_POSTFIX=ms"
+    ],
+    "buildArgs":  ["--parallel"],
+    "installDir": "install"
+  },
+
+  "dependencies": {}
+}

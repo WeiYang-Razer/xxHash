@@ -1,0 +1,11 @@
+build/
+tests/
+fuzz/
+cli/
+doc/
+Doxyfile
+Doxyfile-internal
+Makefile
+appveyor.yml
+clib.json
+*.pc.in
