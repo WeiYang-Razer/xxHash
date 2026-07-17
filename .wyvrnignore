@@ -1,4 +1,5 @@
 build/
+wyvrn_internal/
 tests/
 fuzz/
 cli/
@@ -9,3 +10,5 @@ Makefile
 appveyor.yml
 clib.json
 *.pc.in
+.git
+.github

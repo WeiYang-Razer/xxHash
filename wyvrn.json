@@ -1,6 +1,6 @@
 {
   "name": "xxhash",
-  "version": "0.8.3.0",
+  "version": "0.8.3.2",
   "schemaVersion": 2,
   "description": "Extremely fast non-cryptographic hash algorithm (xxHash)",
   "kind": "StaticLib",
@@ -10,7 +10,11 @@
   },
 
   "compatibility": {
-    "compiler.cppstd": "lte",
+    "os": "exact",
+    "arch": "exact",
+    "compiler": "exact",
+    "compiler.version": "exact-or-newer",
+    "compiler.cppstd": "exact-or-newer",
     "compiler.runtime": "exact",
     "options.shared": "exact"
   },
